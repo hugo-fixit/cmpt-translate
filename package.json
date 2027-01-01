@@ -31,7 +31,7 @@
     "version": "auto-changelog-plus -p"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^9.1.0",
+    "@antfu/eslint-config": "^11.0.0",
     "auto-changelog-plus": "^1.3.0",
     "eslint": "^10.7.0"
   }
